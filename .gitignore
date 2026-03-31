@@ -1,0 +1,12 @@
+build/
+package/
+.vscode/
+.cache/
+.cache/clangd/index/
+# Python output and compilation files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.py[cod]
+*$py.class
